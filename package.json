@@ -1,0 +1,1 @@
+{"description":"Harbor Derby: Harbor City vs Ember United, an original six-a-side soccer game.","license":"MIT","name":"makefun-soccer-game","private":true,"scripts":{"hand-in":"node main.ts","serve":"node serve.ts"},"type":"module","version":"1.0.0"}
